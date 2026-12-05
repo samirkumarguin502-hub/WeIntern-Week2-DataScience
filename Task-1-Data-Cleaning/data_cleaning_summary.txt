@@ -1,0 +1,56 @@
+
+OLIST BRAZILIAN E-COMMERCE DATASET
+DATA CLEANING SUMMARY REPORT
+
+1. DATASET OVERVIEW
+- Total datasets: 9
+- Original datasets loaded and inspected.
+- Data cleaning performed using Python and Pandas.
+
+2. MISSING VALUE HANDLING
+- Missing values identified across all datasets.
+- Product category missing values filled with 'unknown'.
+- Optional review comments retained.
+- Missing order timestamps retained.
+- Missing product measurements retained.
+
+3. DUPLICATE HANDLING
+- Exact duplicate rows identified in geolocation dataset.
+- 261,831 duplicate rows removed.
+- Other datasets had no exact duplicate rows.
+
+4. OUTLIER ANALYSIS
+- IQR method used for numerical outlier detection.
+- Boxplots created for important numerical features.
+- Outliers were investigated but not automatically removed.
+
+5. NUMERICAL VALIDATION
+- Negative and zero values investigated.
+- Zero freight values retained.
+- Zero payment records retained for further analysis.
+- Four zero product weights converted to missing values.
+
+6. DATA TYPE AND COLUMN STANDARDIZATION
+- Date columns converted to datetime.
+- Postal code columns converted to string.
+- Product column spelling corrections applied:
+  product_name_lenght -> product_name_length
+  product_description_lenght -> product_description_length
+
+7. CATEGORICAL ENCODING
+- Payment type: One-Hot Encoding.
+- Order status: One-Hot Encoding.
+- Customer state: Label Encoding.
+- Product category: Label Encoding.
+- Encoded datasets saved separately.
+
+8. DATA EXPORT AND VALIDATION
+- Nine cleaned datasets exported as CSV.
+- Four encoded datasets exported separately.
+- All nine cleaned datasets passed export verification.
+- Before-and-after comparison saved as CSV.
+
+9. FINAL RESULT
+- Cleaned datasets are available in data/cleaned/.
+- Encoded datasets are available in data/encoded/.
+- Comparison report is available in reports/.
