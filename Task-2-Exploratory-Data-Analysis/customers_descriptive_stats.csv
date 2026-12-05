@@ -1,0 +1,6 @@
+,count,unique,top,freq,mean,std,min,25%,50%,75%,max
+customer_id,99441,99441,06b8999e2fba1a1fbc88172c00ba8bc7,1,,,,,,,
+customer_unique_id,99441,96096,8d50f5eadf50201ccdcedfb9e2ac8455,17,,,,,,,
+customer_zip_code_prefix,99441.0,,,,35137.47458291851,29797.938996206114,1003.0,11347.0,24416.0,58900.0,99990.0
+customer_city,99441,4119,sao paulo,15540,,,,,,,
+customer_state,99441,27,SP,41746,,,,,,,

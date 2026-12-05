@@ -1,0 +1,9 @@
+,count,unique,top,freq
+order_id,99441,99441,e481f51cbdc54678b7cc49136f2d6af7,1
+customer_id,99441,99441,9ef432eb6251297304e76186b10a928d,1
+order_status,99441,8,delivered,96478
+order_purchase_timestamp,99441,98875,2018-03-31 15:08:21,3
+order_approved_at,99281,90733,2018-02-27 04:31:10,9
+order_delivered_carrier_date,97658,81018,2018-05-09 15:48:00,47
+order_delivered_customer_date,96476,95664,2018-05-14 20:02:44,3
+order_estimated_delivery_date,99441,459,2017-12-20,522
