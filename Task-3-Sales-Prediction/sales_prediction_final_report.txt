@@ -1,0 +1,30 @@
+
+SALES PREDICTION MODEL - FINAL REPORT
+=====================================
+
+SELECTED MODEL:
+Tuned Random Forest Regressor
+
+BEST HYPERPARAMETERS:
+{'n_estimators': 200, 'min_samples_split': 5, 'min_samples_leaf': 4, 'max_features': 0.7, 'max_depth': 5}
+
+MODEL PERFORMANCE:
+RMSE: 6972.71
+MAE:  5392.17
+R2:   0.5569
+
+CROSS-VALIDATION RMSE:
+8904.42
+
+BUSINESS INTERPRETATION:
+The tuned Random Forest model achieved the lowest test RMSE
+and highest R2 among the three evaluated models.
+
+Historical sales features were the strongest predictors.
+The model can support daily sales forecasting, inventory
+planning and operational decision-making.
+
+LIMITATION:
+The model explains approximately 55.69%
+of the variation in test-set daily sales. Further improvement
+and validation are recommended before production use.
