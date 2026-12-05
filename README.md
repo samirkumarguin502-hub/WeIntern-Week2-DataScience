@@ -1,91 +1,71 @@
 WeIntern Week 2 – Data Science Project
 
-Project Overview
+End-to-End Data Science Project Using Olist Brazilian E-Commerce Dataset
 
-An end-to-end Data Science project using the Brazilian E-Commerce Public Dataset (Olist).
-
-This project covers three stages of the Data Science workflow:
-
-1. Data Cleaning and Preprocessing
-2. Exploratory Data Analysis (EDA)
-3. Sales Prediction using Machine Learning
-
-Project Objectives
-
-- Prepare reliable datasets through data cleaning and preprocessing.
-- Identify business patterns, trends and insights through EDA.
-- Build and evaluate machine learning models for daily sales prediction.
-- Translate analytical findings into business recommendations.
+This project demonstrates an end-to-end data science workflow using the Olist Brazilian E-Commerce dataset. It covers data cleaning, exploratory data analysis, visualization, and sales prediction.
 
 Project Tasks
 
-Task 1 – Data Cleaning and Preprocessing
+Task 1 – Data Cleaning
 
-- Load and inspect nine Olist datasets.
-- Handle missing values and duplicate records.
-- Standardize column names and data types.
-- Perform data validation and categorical encoding.
-- Export cleaned datasets and cleaning reports.
+- Data loading and inspection
+- Missing value handling
+- Duplicate detection and removal
+- Data type standardization
+- Categorical encoding
+- Data quality validation
 
-Task 2 – Exploratory Data Analysis
+Task 2 – Exploratory Data Analysis (EDA)
 
-- Generate descriptive statistics.
-- Analyze distributions using histograms and KDE plots.
-- Examine correlations and outliers.
-- Analyze order, payment, product and customer patterns.
-- Create visualizations and business insights.
+- Descriptive statistical analysis
+- Distribution and correlation analysis
+- Histograms, KDE plots and boxplots
+- Customer, product and payment analysis
+- Business insights and recommendations
 
 Task 3 – Sales Prediction
 
-- Build a daily sales dataset.
-- Perform date-based feature engineering.
-- Create lag and rolling-average features.
-- Train Linear Regression and Random Forest models.
-- Evaluate using RMSE, MAE and R².
-- Perform hyperparameter tuning.
-- Interpret model performance and limitations.
+- Daily sales dataset preparation
+- Date-based feature engineering
+- Lag and rolling average features
+- Chronological train-test split
+- Linear Regression baseline
+- Random Forest Regression
+- Model evaluation and comparison
+- Feature importance and actual-vs-predicted visualization
 
-Technology Stack
+Repository Structure
+
+WeIntern-Week2-DataScience/
+│
+├── Task-1-Data-Cleaning/
+├── Task-2-Exploratory-Data-Analysis/
+├── Task-3-Sales-Prediction/
+├── README.md
+└── requirements.txt
+
+Tools and Technologies
 
 - Python
 - Jupyter Notebook
-- Pandas and NumPy
-- Matplotlib and Seaborn
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 - Scikit-learn
-- Joblib
 
-Final Model Performance
+Dataset
 
-Selected model: Tuned Random Forest Regressor
+Olist Brazilian E-Commerce Dataset.
 
-Metric| Test Result
-RMSE| 6972.71
-MAE| 5392.17
-R²| 0.5569
+Project Objective
 
-Project Structure
+To demonstrate practical data science skills through data preprocessing, exploratory analysis, business insight generation and predictive modelling.
 
-WeIntern-Week2-DataScience/
-├── Task-1-Data-Cleaning/
-├── Task-2-EDA/
-├── Task-3-Sales-Prediction/
-├── requirements.txt
-└── README.md
+Author
 
-Limitations and Future Scope
+Samir Kumar Guin
 
-The current sales prediction model performs one-step-ahead forecasting. Recursive multi-step forecasting can be explored for 30-day predictions. Long-term forecasting requires seasonal analysis, additional business variables and further validation.
+Project Status
 
-How to Run
-
-1. Clone this repository.
-2. Install dependencies using "pip install -r requirements.txt".
-3. Open the relevant Jupyter Notebook.
-4. Configure dataset paths.
-5. Execute notebook cells sequentially.
-
-Conclusion
-
-This project demonstrates an end-to-end Data Science workflow, from data preparation and exploratory analysis to machine learning model development and business interpretation.
-
-Project: WeIntern Week 2 – Data Science
+Completed – Week 2 Data Science Project
